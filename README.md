@@ -1,6 +1,6 @@
 # excel-automation-showcase
 
-Portfolio showcase of **13 commercial Excel tools** I designed and listed on digital marketplaces (Gumroad & Shopee), paired with **1 free Lite Excel template** and **open Python (`openpyxl`) automation scripts**.
+Portfolio showcase of **13 commercial Excel tools** I designed and listed on digital marketplaces, paired with **1 free Lite Excel template** and **open Python (`openpyxl`) automation scripts**.
 
 > Paid commercial Excel workbooks are **not** distributed in this repository.
 
@@ -12,7 +12,7 @@ Portfolio showcase of **13 commercial Excel tools** I designed and listed on dig
 - **1 free Lite template** (`samples/lite_budget_tracker.xlsx`) generated reproducibly via Python.
 - **2 reusable automation utilities** for merging worksheets and cleaning messy Excel exports.
 
-### Catalog Snapshot (Screenshots Placeholder)
+### Selected Products
 
 | # | Product Name | Focus Area |
 | --- | --- | --- |
@@ -21,7 +21,6 @@ Portfolio showcase of **13 commercial Excel tools** I designed and listed on dig
 | 10 | 目標複利試算 | Compound-growth goal calculator |
 | 12 | 財報一頁通 | One-page financial statement dashboard |
 | 13 | 台股抽籤試算 | Taiwan stock IPO subscription tracker |
-| ... | *(Add remaining titles & screenshots under `assets/`)* | — |
 
 ## 2. What I Built
 
@@ -47,5 +46,3 @@ python scripts/merge_worksheets.py --input path/to/raw.xlsx --output merged.xlsx
 # Clean whitespace, numeric strings, and duplicate rows
 python scripts/clean_dirty_data.py --input path/to/dirty.xlsx --output cleaned.xlsx
 ```
-
-*Add product showcase screenshots under `assets/` and link your Gumroad storefront here.*
